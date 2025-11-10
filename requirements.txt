@@ -1,0 +1,8 @@
+Flask
+torch
+torchvision
+numpy
+matplotlib
+face_recognition
+dlib-bin
+opencv-python
